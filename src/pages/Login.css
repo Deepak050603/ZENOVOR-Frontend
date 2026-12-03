@@ -1,0 +1,114 @@
+
+.auth-page {
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 665px;
+  padding: 60px 50px;
+  background: white;
+  border: 1px solid #eee;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.auth-header p {
+  color: #777;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: 600;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.auth-form input:focus {
+  border-color: #222;
+}
+
+/* Forgot Password Link */
+.auth-form .forgot-password {
+  align-self: flex-start;
+  margin-top: 10px;
+  color: #555;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.auth-form .forgot-password:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* Login / Register Button */
+.auth-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.auth-btn:hover {
+  background: #444;
+}
+
+/* Login / Register Switch */
+.auth-switch {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.auth-switch p {
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.auth-switch button {
+  background: none;
+  border: none;
+  color: #222;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .auth-container {
+    padding: 30px 25px;
+  }
+
+  .auth-header h1 {
+    font-size: 24px;
+  }
+}

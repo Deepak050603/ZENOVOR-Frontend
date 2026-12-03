@@ -1,0 +1,126 @@
+
+.order-details-page {
+  min-height: 70vh;
+  padding: 50px 8%;
+  color: #222;
+}
+
+.order-details-page h1 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* Common section styling */
+.order-info,
+.order-products,
+.delivery-details,
+.payment-details,
+.order-summary {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.order-details-page h2 {
+  font-size: 19px;
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+/* Order information */
+.order-info p,
+.delivery-details p,
+.payment-details p {
+  font-size: 14px;
+  color: #666;
+  margin: 10px 0;
+}
+
+/* Products */
+.order-product {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.order-product:last-child {
+  border-bottom: none;
+}
+
+.order-product img {
+  width: 140px;
+  height: 160px;
+  object-fit: contain;
+  background: #f8f8f8;
+  border-radius: 5px;
+}
+
+.order-product h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.order-product p {
+  font-size: 14px;
+  color: #666;
+  margin: 8px 0;
+}
+
+/* Order summary */
+.order-summary h3 {
+  font-size: 20px;
+  color: #222;
+}
+
+/* Loading */
+.order-details-page > h2 {
+  text-align: center;
+  padding: 80px 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .order-details-page {
+    padding: 30px 5%;
+  }
+
+  .order-details-page h1 {
+    font-size: 23px;
+  }
+
+  .order-info,
+  .order-products,
+  .delivery-details,
+  .payment-details,
+  .order-summary {
+    padding: 18px;
+  }
+
+  .order-product {
+    gap: 15px;
+  }
+
+  .order-product img {
+    width: 100px;
+    height: 120px;
+  }
+
+  .order-product h3 {
+    font-size: 16px;
+  }
+}
+.back-to-orders {
+  display: inline-block;
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.back-to-orders:hover {
+  color: #d4af37;
+}
